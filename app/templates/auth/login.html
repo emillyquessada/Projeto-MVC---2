@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h1> Fazer Login</h1>
+    <form action="/auth/login" method="post">
+        E-mail: <input type="email" name="email" required>
+        <br>
+        Senha: <input type="password" name="senha_hash">
+        <br>
+        <button type="submit"> Entrar</button>
+        {% if erro %}
+            <p style="color: red;">{{ erro }}</p>
+        {% endif %}
+    </form>
+    <p> Não tem conta? <a href="/auth/cadastro">Entrar</a></p>
+</body>
+</html>
