@@ -4,6 +4,8 @@ from fastapi.templating import Jinja2Templates
 from fastapi.responses import HTMLResponse, RedirectResponse
 
 from app.controllers import auth_controller
+
+from app.auth import get_usuario_opcional
 app = FastAPI(title = "Sistema MVC")
 
 # Configrar o fastapi para servir os arquivos CSS, JS, IMG
