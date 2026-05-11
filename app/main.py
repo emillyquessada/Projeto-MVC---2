@@ -38,3 +38,4 @@ def home(
             "home.html",
             {"request": request, "usuario": usuario}
         )
+
