@@ -7,6 +7,7 @@ from app.controllers import auth_controller
 from app.controllers import admin_controller
 from app.controllers import categoria_controller
 from app.controllers import produto_controller
+from app.controllers import movimentacao_controller
 
 
 from app.auth import get_usuario_opcional
@@ -23,7 +24,7 @@ app.include_router(auth_controller.router)
 app.include_router(admin_controller.router)
 app.include_router(categoria_controller.router)
 app.include_router(produto_controller.router)
-
+app.include_router(movimentacao_controller.router)
 
 #Tela inicial
 @app.get("/")
